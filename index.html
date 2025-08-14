@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>YouTube to Text</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>YouTube to Text</h1>
+    <div class="tagline">Paste a YouTube link and get the transcript!</div>
+    <label for="youtube-url">YouTube URL:</label>
+    <input type="url" id="youtube-url" placeholder="https://youtube.com/..." />
+    <button id="transcribe-btn">Transcribe</button>
+    <div id="status"></div>
+    <label for="transcript-preview">Transcript:</label>
+    <textarea id="transcript-preview" rows="10" readonly></textarea>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
